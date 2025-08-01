@@ -1,0 +1,157 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JalSaafi – Smart Oil Spill Bot</title>
+  <style>
+    /* Reset styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body, html {
+      height: 100%;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: white;
+    }
+
+    /* Video background styling */
+    #background-video {
+      position: fixed;
+      right: 0;
+      bottom: 0;
+      min-width: 100%;
+      min-height: 100%;
+      z-index: -1;
+      object-fit: cover;
+    }
+
+    main {
+      background: rgba(0, 0, 0, 0.55);
+      padding: 2rem;
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem;
+      background-color: rgba(0, 0, 0, 0.6);
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 0.5rem;
+      color: #00ccff;
+    }
+
+    section {
+      margin: 2rem 0;
+      background: rgba(0, 0, 0, 0.5);
+      padding: 1.5rem;
+      border-radius: 10px;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      border-bottom: 2px solid #00ccff;
+      display: inline-block;
+    }
+
+    .students {
+      display: flex;
+      justify-content: space-around;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .student-card {
+      background-color: rgba(255, 255, 255, 0.1);
+      padding: 1rem;
+      border-radius: 10px;
+      text-align: center;
+      width: 220px;
+    }
+
+    .student-card img {
+      width: 100%;
+      border-radius: 50%;
+      margin-bottom: 1rem;
+      border: 2px solid #00ccff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: rgba(0, 0, 0, 0.7);
+      margin-top: 2rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 🌊 Background Video -->
+  <video autoplay muted loop id="background-video">
+    <source src="ocean.mp4" type="video/mp4" />
+    Your browser does not support the video tag.
+  </video>
+
+  <main>
+    <header>
+      <h1>JalSaafi – Smart Oil Spill Bot</h1>
+      <p>A student-made bot to protect our waters and future</p>
+    </header>
+
+    <section>
+      <h2>🌍 The Problem</h2>
+      <p>
+        Oil spills threaten marine ecosystems and economies. Traditional cleanup methods are inefficient, and delays cause irreversible damage. Coastal livelihoods suffer as fishing becomes unsafe and unsustainable.
+      </p>
+    </section>
+
+    <section>
+      <h2>🛠️ Our Solution</h2>
+      <p>
+        JalSaafi is a hovercraft robot that detects oil spills in real-time, initiates cleanup with MSC sheets, and predicts fishing safety using live sensors (pH, turbidity, temperature, oil presence). It also avoids aquatic life using ultrasonic detection and vibration.
+      </p>
+    </section>
+
+    <section>
+      <h2>🤖 Meet Our Bot</h2>
+      <p>
+        The JalSaafi bot floats on water, scans for spills and poor water quality, and cleans using eco-friendly MSC sheets. Controlled by ESP32, it can relay data to a web dashboard for live monitoring.
+      </p>
+    </section>
+
+    <section>
+      <h2>👩‍🔬 About the Team</h2>
+      <div class="students">
+        <div class="student-card">
+          <img src="student1.jpg" alt="Naishtha" />
+          <h3>Navishtha</h3>
+          <p>Electronics & Dashboard</p>
+        </div>
+        <div class="student-card">
+          <img src="student2.jpg" alt="Dev" />
+          <h3>Dev</h3>
+          <p>Bot Design & Automation</p>
+        </div>
+        <div class="student-card">
+          <img src="student3.jpg" alt="Hriday" />
+          <h3>Hriday</h3>
+          <p>Sensor Calibration & Research</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      Created by Navishtha, Dev, Hriday — Guided by Tanveer Ma'am
+    </footer>
+  </main>
+
+</body>
+</html>
